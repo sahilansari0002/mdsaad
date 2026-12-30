@@ -1,16 +1,48 @@
-# React + Vite
+<a href="https://github.com/sahilansari0002/mdsaad"><img src="docs/readme-hero.svg" width="100%" alt="Md Saad — A React and Vite website with Tailwind CSS."></a>
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<p align="center">
+  <a href="#about">About</a> &nbsp; ✦ &nbsp;
+  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
+  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
+</p>
 
-Currently, two official plugins are available:
+<a name="about"></a>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 01. About
 
-## React Compiler
+**Md Saad** — A React and Vite website with Tailwind CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
 
-## Expanding the Oxlint configuration
+<a name="inside"></a>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 02. Inside the project
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vite-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Vite"> <img src="https://img.shields.io/badge/React-0b100e?style=for-the-badge&logoColor=c6f24e" alt="React"> <img src="https://img.shields.io/badge/JavaScript-0b100e?style=for-the-badge&logoColor=c6f24e" alt="JavaScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Tailwind CSS">
+</p>
+
+- **Repository:** [mdsaad](https://github.com/sahilansari0002/mdsaad)
+- **Tech stack:** Vite, React, JavaScript, Tailwind CSS
+- **Live site:** not published from this repository
+
+<a name="setup"></a>
+
+## 03. Run locally
+
+```sh
+git clone https://github.com/sahilansari0002/mdsaad.git
+cd mdsaad
+npm install
+npm run dev
+```
+
+
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
+
+<p align="center">
+  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
+  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
+  <a href="#about">Back to top ↑</a>
+</p>
